@@ -11,6 +11,8 @@ PARTS = [
 
 def run():
     line = "".join(PARTS)
+    assert 1 <= len(line) <= 200, len(line)
+    assert line == line.strip()
     print(line, flush=True)
     folder = _join(getcwd(), "output")
     try:
