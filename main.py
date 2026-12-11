@@ -17,6 +17,7 @@ def run():
     folder = _join(getcwd(), "output")
     try:
         makedirs(folder, exist_ok=True)
+        chmod(folder, 0o755)
         path = _join(folder, "entry.txt")
         with open(path, "w", encoding="utf-8") as out:
             out.write(line)
